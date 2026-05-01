@@ -1,0 +1,13 @@
+{
+  "name": "Remix: PlacementOS",
+  "description": "The ultimate placement preparation platform with AI interviews, aptitude training, and community discussion.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Interviews",
+    "Resume Analysis",
+    "Coding Practice",
+    "Placement Analytics"
+  ]
+}
